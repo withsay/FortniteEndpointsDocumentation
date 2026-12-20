@@ -23,6 +23,7 @@ Auth Required: Yes ([EOS Connect Token](../README.md), `MagpieService` Client Fe
 | --- | --- | --- | --- |
 | Sprites | Legacy / C7 | `05b7e211-c684-4622-a9e2-10e6ede94d60` | `*` |
 | Sprites | C7S3 | `70329e8f-f377-4a73-90cf-76b7ace87a07` | `*` |
+| Sprites | C7S4 | `828c9446-3eb8-497e-a282-d95b92243c14` | `*` |
 | Sprites | C8S1 | `9cdd0076-97b9-428c-913a-acb19654245e` | `*` (`Currency_ExtractionPoints` = Sprite Dust, etc.) |
 | Gizmos (Delilah) | Legacy | `8b991104-a282-4fa3-a5ba-3242cec8e739` | `/MorningBell/Delilah/Item00...` |
 | Gizmos (TurtlePecan) | C8S1 | `d5e519aa-b495-4104-93a1-e7b82f0a95dc` | `/MorningBell/TurtlePecan/Item00`, `Item01`, `Item03`, `Item05` (and `.../UnseenStatus`) |
